@@ -1,0 +1,285 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #e6e2d8;
+  color: #1a202c;
+  margin: 0;
+  line-height: 1.6;
+}
+
+header {
+  background-color: #002147;
+  color: #faf8f5;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0 0 8px 0;
+  font-size: 2rem;
+  letter-spacing: 1px;
+}
+
+header p {
+  margin: 0;
+  font-size: 0.95rem;
+  letter-spacing: 1.5px;
+}
+
+nav {
+  background-color: #5D76A9;
+  padding: 10px 20px;
+  position: relative;
+}
+
+nav ul {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+nav a {
+  color: #faf8f5;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 8px 12px;
+  display: inline-block;
+}
+
+nav a:hover {
+  color: #002147;
+}
+
+main {
+  max-width: 960px;
+  margin: 24px auto;
+  padding: 0 20px;
+}
+
+section {
+  background-color: #f7f5f0;
+  color: #1a202c;
+  margin-bottom: 24px;
+  padding: 24px;
+  border-radius: 8px;
+  border: 1px solid #cfc9bc;
+}
+
+section h2 {
+  margin-top: 0;
+  color: #002147;
+  border-bottom: 2px solid #d5cfc2;
+  padding-bottom: 8px;
+}
+
+.about-content {
+  display: flex;
+  align-items: flex-start;
+  gap: 24px;
+}
+
+#about img {
+  width: 180px;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 3px solid #002147;
+  flex-shrink: 0;
+}
+
+.about-text p {
+  margin-top: 0;
+  margin-bottom: 12px;
+  line-height: 1.7;
+}
+
+.about-text p:last-child {
+  margin-bottom: 0;
+}
+
+.skills-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px;
+}
+
+.skills-list li {
+  background-color: #e8edf5;
+  color: #002147;
+  border-left: 4px solid #002147;
+  padding: 12px 16px;
+  border-radius: 4px;
+  font-weight: bold;
+}
+
+.card-container {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  flex: 1 1 250px;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid #c5cedb;
+  border-top: 4px solid #002147;
+  padding: 20px;
+  border-radius: 8px;
+  background-color: #e8edf5;
+  box-sizing: border-box;
+}
+
+.card h3 {
+  margin-top: 0;
+  margin-bottom: 6px;
+  color: #002147;
+}
+
+.project-tech {
+  font-size: 0.85rem;
+  font-weight: bold;
+  color: #5D76A9;
+  margin-top: 0;
+  margin-bottom: 12px;
+}
+
+.card p {
+  margin-top: 0;
+  flex-grow: 1;
+}
+
+.project-link {
+  display: inline-block;
+  align-self: flex-start;
+  margin-top: 12px;
+  padding: 8px 14px;
+  background-color: #002147;
+  color: #faf8f5;
+  text-decoration: none;
+  border-radius: 4px;
+  font-size: 0.9rem;
+  font-weight: bold;
+}
+
+.project-link:hover {
+  background-color: #5D76A9;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+form label {
+  font-weight: bold;
+  color: #002147;
+}
+
+form input,
+form textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #b8c2d1;
+  border-radius: 4px;
+  background-color: #faf8f5;
+  color: #1a202c;
+  font-family: inherit;
+  font-size: 1rem;
+  box-sizing: border-box;
+}
+
+form input:focus,
+form textarea:focus {
+  outline: none;
+  border-color: #5D76A9;
+}
+
+form button {
+  padding: 12px 24px;
+  background-color: #002147;
+  color: #faf8f5;
+  border: none;
+  border-radius: 4px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  align-self: flex-start;
+}
+
+form button:hover {
+  background-color: #5D76A9;
+}
+
+footer {
+  background-color: #002147;
+  color: #faf8f5;
+  padding: 20px;
+  text-align: center;
+  margin-top: 24px;
+}
+
+@media (max-width: 600px) {
+  header {
+    padding: 28px 16px;
+  }
+
+  header h1 {
+    font-size: 1.35rem;
+    line-height: 1.3;
+  }
+
+  header p {
+    font-size: 0.75rem;
+    letter-spacing: 0.8px;
+  }
+
+  nav {
+    cursor: pointer;
+    text-align: left;
+  }
+
+  nav::before {
+    content: "\2630  Menu";
+    display: inline-block;
+    color: #faf8f5;
+    font-weight: bold;
+    font-size: 1.05rem;
+    padding: 4px 0;
+  }
+
+  nav ul {
+    display: none;
+    flex-direction: column;
+    text-align: left;
+    gap: 4px;
+    padding-top: 10px;
+    border-top: 1px solid rgba(250, 248, 245, 0.25);
+    margin-top: 8px;
+  }
+
+  nav:focus-within ul {
+    display: flex;
+  }
+
+  nav a {
+    display: block;
+    padding: 8px 4px;
+  }
+
+  .about-content {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .card-container {
+    flex-direction: column;
+  }
+}

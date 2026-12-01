@@ -99,15 +99,11 @@ a:hover {
 }
 
 /* CSS Laboratory 4 */
-* {
-    box-sizing: border-box;
-}
-
 body {
     font-family: Arial, sans-serif;
-    background-color: #f4f4f4;
+    background-color: whitesmoke;
     padding: 20px;
-    color: #222222;
+    color: black;
 }
 
 .blog-header {
@@ -124,7 +120,7 @@ body {
 .blog-header p {
     font-size: 0.95rem;
     line-height: 1.5;
-    color: #444444;
+    color: dimgray;
 }
 
 .card-container {
@@ -139,9 +135,10 @@ body {
     min-height: 320px;
     padding: 24px;
     margin: 12px;
-    border: 1px solid #b8c2cc;
+    border: 1px solid silver;
     border-radius: 8px;
-    background-color: #ffffff;
+    background-color: white;
+    box-sizing: border-box;
 }
 
 .card h2 {
@@ -153,7 +150,44 @@ body {
 .card p {
     font-size: 0.9rem;
     line-height: 1.5;
-    color: #333333;
+    color: darkslategray;
 }
 
 /* CSS Laboratory 5 */
+body {
+  font-family: Arial, sans-serif;
+  background-color: whitesmoke;
+  padding: 40px 20px;
+  margin: 0;
+}
+
+.card-container {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  flex: 1 1 220px;
+  max-width: 300px;
+  padding: 20px;
+  background-color: white;
+  border: 1px solid lightgray;
+  border-radius: 8px;
+  box-sizing: border-box;
+}
+
+.card h2 {
+  margin-top: 0;
+}
+
+.card p {
+  line-height: 1.5;
+}
+
+.card a {
+  display: inline-block;
+  margin-top: 10px;
+}
